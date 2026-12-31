@@ -132,6 +132,21 @@ const projects: Project[] = [
     ],
     npmUrl: 'https://www.npmjs.com/package/perf-audit-cli?activeTab=readme',
     image: '/images/perf-audit-cli.webp'
+  },
+  {
+    id: 8,
+    title: 'Agent Observatory',
+    description:
+      'Claude Code や Codex などの AI ツールの作業を、ローカルのログから読み取って可視化する Mac 向けアプリです。セッションの振り返り、全文検索、トークン使用量の分析ができます。',
+    technologies: [
+      { name: 'Nuxt.js', color: 'green' },
+      { name: 'Vue.js', color: 'green' },
+      { name: 'TypeScript', color: 'blue' },
+      { name: 'Electron', color: 'cyan' },
+      { name: 'Vitest', color: 'green' }
+    ],
+    repositoryUrl: 'https://github.com/noriyuki-shimizu/agent-observatory',
+    image: '/images/agent-observatory-600x400.webp'
   }
 ]
 
